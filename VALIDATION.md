@@ -20,3 +20,4 @@
 - Date discipline: Kunar school blast, Macy's parade, Libertadores final, Qatar GP pole, and Falklands ruling remain named as Saturday 28 November exclusions. Taiwan and Victoria remain Sunday results. The unresolved measles item was not selected; Kim Jong Un's possible visit remains omitted because it is unconfirmed.
 - Source scope: story wording and dates follow the supplied TASK and REVISION fact sets; no separate live-source recheck was performed. Timeline hours follow the supplied brief; `≈22:00` remains marked approximate.
 - Build: `render.py` creates the illustration with installed DejaVu type; runtime `main.ts` uses Node's standard library to copy the checked-in deterministic PNG to the requested output directory.
+- README badge fix: replaced only the three badge lines with the required new make.fun badge URLs. One re-render confirmed `entry.png` remains byte-identical at SHA-256 `12bf52ca73173e1aa2be42f3958e2d9772cacebd9aef326aa03a9c4914e4c8f4`.
